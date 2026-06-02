@@ -1,0 +1,6 @@
+{
+  "name": "Live Sales Tutor and Meeting Recorder",
+  "description": "A web-based meeting recorder and real-time sales pitch coach that transcribes pitches, detects sentiment, and provides instant coaching tips using Gemini.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
